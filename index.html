@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web3Auth Vite Demo</title>
+  </head>
+  <body>
+    <h1>Web3Auth Vite Demo</h1>
+    <label for="chain">Select chain:</label>
+    <select id="chain">
+      <option value="eip155:0x5">Ethereum Goerli (eip155:0x5)</option>
+      <option value="eip155:0x1">Ethereum Mainnet (eip155:0x1)</option>
+      <option value="solana:devnet" selected>Solana Devnet</option>
+      <option value="solana:mainnet">Solana Mainnet</option>
+    </select>
+    <div>
+      <button id="login">Login</button>
+      <button id="logout" disabled>Logout</button>
+    </div>
+    <pre id="output">Not connected</pre>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
